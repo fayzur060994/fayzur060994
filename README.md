@@ -1,42 +1,63 @@
 <div align="center">
 
-# 👑 FAYZUR RAHMAN
-### WORLD-KING × RENAISSANCE MAN × POLYMATH
+```
+███████╗ █████╗ ██╗   ██╗███████╗██╗   ██╗██████╗ 
+██╔════╝██╔══██╗╚██╗ ██╔╝╚══███╔╝██║   ██║██╔══██╗
+█████╗  ███████║ ╚████╔╝   ███╔╝ ██║   ██║██████╔╝
+██╔══╝  ██╔══██║  ╚██╔╝   ███╔╝  ██║   ██║██╔══██╗
+██║     ██║  ██║   ██║   ███████╗╚██████╔╝██║  ██║
+╚═╝     ╚═╝  ╚═╝   ╚═╝   ╚══════╝ ╚═════╝ ╚═╝  ╚═╝
+```
 
-**Sales is Sales. The product may vary, but a good salesperson can sell anything.**
+### Sales × AI × Psychology × Business
 
-![Profile Views](https://komarev.com/ghpvc/?username=fayzur060994&color=D4AF37&style=for-the-badge&label=VISITORS+TO+THE+KINGDOM)
+*Sales is Sales. The product may vary, but a good salesperson can sell anything.*
+
+![Visitors](https://komarev.com/ghpvc/?username=fayzur060994&color=0e75b6&style=flat-square)
 
 </div>
 
 ---
 
-## ⚔️ The Throne Room
+```python
+class Fayzur:
+    def __init__(self):
+        self.experience = "10 years — sales, marketing, business development"
+        self.education  = "BSc Computer Science & Engineering"
+        self.location   = "Savar, Dhaka, Bangladesh"
+        self.currently  = ["Territory Sales Manager", "AI builder", "Author", "Content creator"]
 
-10 years in sales, marketing & business development — electronics, furniture, paint, hospitality, real estate. Territory leadership, dealer networks, KPIs, merchandising, field execution. Now building with AI.
+    def sell(self, product):
+        return f"{product} → sold. The product was never the point."
 
-| 👑 Crown | 🛡️ Shield | 📜 Scroll |
-|---|---|---|
-| Sales Leadership | Business Development | AI Automation |
-| Territory Management | Dealer Networks | Prompt Engineering |
-| Negotiation | Market Intelligence | Video Production |
+    def think(self):
+        return "Truth over agreement. Evidence over assumptions."
+```
 
-## 🏰 Kingdoms Built
+## 🔭 What I'm Building
 
-- 📚 **Books** — মার্কেটিং মাস্টারি · বিক্রির মনস্তত্ত্ব · লিডারশিপ মাস্টারি
-- 🎬 **Sales to Success Bangla** — 58-second sales psychology Shorts
-- 🤖 **DocIntel Pro** — AI document intelligence
-- 🏠 **BRRR UK Guide** — property investment system
-- 🛒 **KINO** — Bangladesh reselling brand
+| Project | What it is |
+|---|---|
+| 📚 **মার্কেটিং মাস্টারি** | 290-page Bangla marketing book |
+| 🧠 **বিক্রির মনস্তত্ত্ব** | Sales psychology, in Bangla |
+| 🎬 **Sales to Success Bangla** | 58-second psychology Shorts |
+| 🤖 **DocIntel Pro** | AI document intelligence |
+| 🏠 **BRRR UK Guide** | Property investment system |
+| 🛒 **KINO** | Bangladesh reselling brand |
 
-## 🧠 The Polymath Orbit
+## 🧭 Orbit
 
-`Psychology` `Economics` `Philosophy` `History` `AI` `Engineering` `Leadership` `Negotiation`
+`Psychology` · `Economics` · `Philosophy` · `History` · `AI` · `Leadership` · `Negotiation` · `Engineering`
 
-> Truth over agreement. Evidence over assumptions. Depth over superficial knowledge.
+## 📊 The Numbers
+
+- **৳12.78 crore** — electronics sales, 3 years
+- **৳2.37 crore** — furniture sales, 454 orders
+- **8 showrooms** — territory under management
+- **3 books** written · **3 YouTube channels** running
 
 <div align="center">
 
-**📍 Savar, Dhaka, Bangladesh** · [LinkedIn](https://linkedin.com/in/fayzur0609) · [Portfolio](https://fayzur060994.github.io/fayzur-portfolio/)
+[LinkedIn](https://linkedin.com/in/fayzur0609) · [Portfolio](https://fayzur060994.github.io/fayzur-portfolio/) · Dhaka, Bangladesh
 
 </div>
